@@ -1,0 +1,45 @@
+{
+  "app": "unique-drop-tracker",
+  "version": 1,
+  "exportedAt": "2026-12-18T11:11:32.068Z",
+  "config": {
+    "currency": "Alz",
+    "alertThreshold": 0
+  },
+  "prices": {
+    "Astral Bike Card - PW5": 1000000000,
+    "Accessory Extender (Awakened)": 2000000000,
+    "Slot Extender (Highest)": 3500000000,
+    "Craftsman's Demonite Lootbox (Helm)": 15000000000,
+    "Slot Extender (Ultimate)": 50000000000,
+    "Craftsman's Demonite Lootbox (Hands)": 15000000000,
+    "All Attack I": 4000000000,
+    "Armor Option Scroll (Ultimate)": 5000000000,
+    "Astral Bikecard - QW7": 1000000000,
+    "Demonite Epaulet of Guardian": 4000000000,
+    "Mazel's Mirage Crystal": 1000000000,
+    "PVE All Skill Amp I": 1000000000
+  },
+  "drops": [
+    {
+      "player": "HSPIN",
+      "tag": "",
+      "item": "Accessory Extender (Awakened)",
+      "map": "Abandoned City",
+      "date": "2026-11-30",
+      "minutes": 1326,
+      "time": "10:06 PM",
+      "key": "HSPIN|Accessory Extender (Awakened)|Abandoned City|2026-11-30|10:06 PM#1"
+    },
+    {
+      "player": "ATIREITOR",
+      "tag": "",
+      "item": "Slot Extender (Highest)",
+      "map": "Abandoned City",
+      "date": "2026-11-30",
+      "minutes": 1331,
+      "time": "10:11 PM",
+      "key": "ATIREITOR|Slot Extender (Highest)|Abandoned City|2026-11-30|10:11 PM#1"
+    }
+  ]
+}
